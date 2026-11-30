@@ -1,0 +1,81 @@
+{
+    "weekStart": "2026-11-30",
+    "weekEnd": "2026-12-06",
+    "days": [
+        {
+            "date": "2026-11-30",
+            "menuLines": [
+                "쌀밥",
+                "순살감자탕",
+                "가라아게&머스타드",
+                "명엽채볶음",
+                "얼무나물무침",
+                "포기김치&깍두기",
+                "둥글레차"
+            ],
+            "hours": "11:00 ~ 14:00",
+            "sourceUrl": "https://www.instagram.com/p/DgWGwAGk_7Y/",
+            "sourceImageUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938689562_18119607386027636_5793328972756965012_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQ0NzMzNzQyNzQwNTI4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gWSUAgH7BuMQ7kNvwHvfSYS&_nc_oc=Adophh54mvno-vxl8-g5PfG45OVC-7DwswSVohpe70-Zwzz8iXkH4XG9cwnn1jcL7xY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=xbi3wLUDCblE-tyC-o7HtQ&_nc_ss=7f70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWDSPfzxvpNnmZHKBiiKgHjlJ8uXGtZO5g-70qFDWvUfQ&oe=6B12C79E"
+        },
+        {
+            "date": "2026-12-01",
+            "menuLines": [
+                "나시고랭볶음밥",
+                "쌀국수",
+                "군만두오꼬노미야끼",
+                "양파절임",
+                "스리라차콘샐러드",
+                "포기김치&깍두기",
+                "망고주스"
+            ],
+            "hours": "11:00 ~ 14:00",
+            "sourceUrl": "https://www.instagram.com/p/DgWGwAGk_7Y/",
+            "sourceImageUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938689562_18119607386027636_5793328972756965012_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQ0NzMzNzQyNzQwNTI4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gWSUAgH7BuMQ7kNvwHvfSYS&_nc_oc=Adophh54mvno-vxl8-g5PfG45OVC-7DwswSVohpe70-Zwzz8iXkH4XG9cwnn1jcL7xY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=xbi3wLUDCblE-tyC-o7HtQ&_nc_ss=7f70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWDSPfzxvpNnmZHKBiiKgHjlJ8uXGtZO5g-70qFDWvUfQ&oe=6B12C79E"
+        },
+        {
+            "date": "2026-12-02",
+            "menuLines": [
+                "쌀밥",
+                "물떡꼬치어묵탕",
+                "닭볶음탕",
+                "김구이&간장양념",
+                "오이고추된장무침",
+                "포기김치&깍두기",
+                "유자차"
+            ],
+            "hours": "11:00 ~ 14:00",
+            "sourceUrl": "https://www.instagram.com/p/DgWGwAGk_7Y/",
+            "sourceImageUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938689562_18119607386027636_5793328972756965012_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQ0NzMzNzQyNzQwNTI4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gWSUAgH7BuMQ7kNvwHvfSYS&_nc_oc=Adophh54mvno-vxl8-g5PfG45OVC-7DwswSVohpe70-Zwzz8iXkH4XG9cwnn1jcL7xY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=xbi3wLUDCblE-tyC-o7HtQ&_nc_ss=7f70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWDSPfzxvpNnmZHKBiiKgHjlJ8uXGtZO5g-70qFDWvUfQ&oe=6B12C79E"
+        },
+        {
+            "date": "2026-12-03",
+            "menuLines": [
+                "쌀밥",
+                "냉이된장국",
+                "제육볶음",
+                "두부구이",
+                "콩나물무침",
+                "포기김치&깍두기",
+                "누룽지차"
+            ],
+            "hours": "11:00 ~ 14:00",
+            "sourceUrl": "https://www.instagram.com/p/DgWGwAGk_7Y/",
+            "sourceImageUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938689562_18119607386027636_5793328972756965012_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQ0NzMzNzQyNzQwNTI4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gWSUAgH7BuMQ7kNvwHvfSYS&_nc_oc=Adophh54mvno-vxl8-g5PfG45OVC-7DwswSVohpe70-Zwzz8iXkH4XG9cwnn1jcL7xY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=xbi3wLUDCblE-tyC-o7HtQ&_nc_ss=7f70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWDSPfzxvpNnmZHKBiiKgHjlJ8uXGtZO5g-70qFDWvUfQ&oe=6B12C79E"
+        },
+        {
+            "date": "2026-12-04",
+            "menuLines": [
+                "쌀밥",
+                "설렁탕",
+                "동태전",
+                "닭가슴살냉채",
+                "양념깻잎지",
+                "포기김치&깍두기",
+                "식혜"
+            ],
+            "hours": "11:00 ~ 14:00",
+            "sourceUrl": "https://www.instagram.com/p/DgWGwAGk_7Y/",
+            "sourceImageUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938689562_18119607386027636_5793328972756965012_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQ0NzMzNzQyNzQwNTI4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gWSUAgH7BuMQ7kNvwHvfSYS&_nc_oc=Adophh54mvno-vxl8-g5PfG45OVC-7DwswSVohpe70-Zwzz8iXkH4XG9cwnn1jcL7xY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=xbi3wLUDCblE-tyC-o7HtQ&_nc_ss=7f70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWDSPfzxvpNnmZHKBiiKgHjlJ8uXGtZO5g-70qFDWvUfQ&oe=6B12C79E"
+        }
+    ]
+}

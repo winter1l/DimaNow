@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-07T02:08:09.896318944Z",
+    "generatedAt": "2026-12-07T08:54:15.397433110Z",
     "datasets": {
         "shuttle": {
             "revision": 2,
@@ -20,12 +20,12 @@
             "sourceUrl": "https://www.dima.ac.kr/?p=1"
         },
         "notice": {
-            "revision": 69,
+            "revision": 70,
             "state": "READY",
-            "publishedAt": "2026-12-06T08:06:59.116498865Z",
-            "lastAttemptAt": "2026-12-06T08:06:59.116498865Z",
-            "url": "notices/c40968e8b55e5df3c11e42d3ed2c442c64839fbf0fa8f75a4bba5bfe116a8142.json",
-            "sha256": "c40968e8b55e5df3c11e42d3ed2c442c64839fbf0fa8f75a4bba5bfe116a8142",
+            "publishedAt": "2026-12-07T08:54:15.397433110Z",
+            "lastAttemptAt": "2026-12-07T08:54:15.397433110Z",
+            "url": "notices/b64804deea4eb91a01fb12c1e4b0875ef6c47015be488e67e06cc3f3031daccc.json",
+            "sha256": "b64804deea4eb91a01fb12c1e4b0875ef6c47015be488e67e06cc3f3031daccc",
             "sourceUrl": "https://www.dima.ac.kr/?p=111"
         },
         "dorm_meal": {
@@ -50,7 +50,7 @@
             "revision": 3,
             "state": "READY",
             "publishedAt": "2026-10-23T18:27:26.029905412Z",
-            "lastAttemptAt": "2026-12-06T08:06:56.389031351Z",
+            "lastAttemptAt": "2026-12-07T08:54:12.405135934Z",
             "url": "app-release/8f5eead7cb46ec18d7c90ab978f4e743700653f01d77f54ce1bcb69f8fbd8df7.json",
             "sha256": "8f5eead7cb46ec18d7c90ab978f4e743700653f01d77f54ce1bcb69f8fbd8df7",
             "sourceUrl": "https://github.com/winter1l/DimaNow/releases"

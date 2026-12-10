@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-09T11:57:29.037097198Z",
+    "generatedAt": "2026-12-10T14:50:16.568785903Z",
     "datasets": {
         "shuttle": {
             "revision": 2,
@@ -20,12 +20,12 @@
             "sourceUrl": "https://www.dima.ac.kr/?p=1"
         },
         "notice": {
-            "revision": 72,
+            "revision": 73,
             "state": "READY",
-            "publishedAt": "2026-12-09T11:57:29.037097198Z",
-            "lastAttemptAt": "2026-12-09T11:57:29.037097198Z",
-            "url": "notices/9b57f384706a249eb97b80e1bdf488b8b1da9b74169372e11d65d98c72ed903b.json",
-            "sha256": "9b57f384706a249eb97b80e1bdf488b8b1da9b74169372e11d65d98c72ed903b",
+            "publishedAt": "2026-12-10T14:50:16.568785903Z",
+            "lastAttemptAt": "2026-12-10T14:50:16.568785903Z",
+            "url": "notices/cc9dd408db31a1a5f0865b109088c9d6bce1b0d483a06d68b356fa000e68c3ef.json",
+            "sha256": "cc9dd408db31a1a5f0865b109088c9d6bce1b0d483a06d68b356fa000e68c3ef",
             "sourceUrl": "https://www.dima.ac.kr/?p=111"
         },
         "dorm_meal": {

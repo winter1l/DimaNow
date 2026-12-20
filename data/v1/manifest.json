@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-20T05:36:59.508709883Z",
+    "generatedAt": "2026-12-20T15:08:55.913636335Z",
     "datasets": {
         "shuttle": {
             "revision": 2,
@@ -12,12 +12,13 @@
         },
         "meal": {
             "revision": 21,
-            "state": "READY",
+            "state": "NEEDS_REVIEW",
             "publishedAt": "2026-12-14T03:08:08.026919232Z",
-            "lastAttemptAt": "2026-12-14T03:08:08.026919232Z",
+            "lastAttemptAt": "2026-12-20T15:08:55.913636335Z",
             "url": "meal/c373db6b0fff24b6d45f254492a4612d2ef1272dada2a256f9009382c2789b83.json",
             "sha256": "c373db6b0fff24b6d45f254492a4612d2ef1272dada2a256f9009382c2789b83",
-            "sourceUrl": "https://www.dima.ac.kr/?p=1"
+            "sourceUrl": "https://www.dima.ac.kr/?p=1",
+            "message": "식단 원격 응답 404"
         },
         "notice": {
             "revision": 78,

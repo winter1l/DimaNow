@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-23T05:09:06.024752980Z",
+    "generatedAt": "2026-12-23T06:29:51.741766364Z",
     "datasets": {
         "shuttle": {
             "revision": 2,
@@ -24,7 +24,7 @@
             "revision": 80,
             "state": "READY",
             "publishedAt": "2026-12-22T07:00:22.848155031Z",
-            "lastAttemptAt": "2026-12-22T07:00:22.848155031Z",
+            "lastAttemptAt": "2026-12-23T06:29:51.741766364Z",
             "url": "notices/09f9c01ae23576437be95cc13cb97e12c965aae754e0590b53fa270be07fd2f4.json",
             "sha256": "09f9c01ae23576437be95cc13cb97e12c965aae754e0590b53fa270be07fd2f4",
             "sourceUrl": "https://www.dima.ac.kr/?p=111"

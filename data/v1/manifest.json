@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2027-01-02T05:08:51.222379213Z",
+    "generatedAt": "2027-01-02T07:01:38.883629003Z",
     "datasets": {
         "shuttle": {
             "revision": 2,
@@ -24,7 +24,7 @@
             "revision": 85,
             "state": "READY",
             "publishedAt": "2027-01-01T07:36:13.248385225Z",
-            "lastAttemptAt": "2027-01-01T07:36:13.248385225Z",
+            "lastAttemptAt": "2027-01-02T07:01:38.883629003Z",
             "url": "notices/59739f750d6265f83e2847e02b1e45c7cee4b0ad379b7cdac1d3296ff2038abd.json",
             "sha256": "59739f750d6265f83e2847e02b1e45c7cee4b0ad379b7cdac1d3296ff2038abd",
             "sourceUrl": "https://www.dima.ac.kr/?p=111"
@@ -51,7 +51,7 @@
             "revision": 3,
             "state": "READY",
             "publishedAt": "2026-10-23T18:27:26.029905412Z",
-            "lastAttemptAt": "2027-01-01T07:36:10.686265207Z",
+            "lastAttemptAt": "2027-01-02T07:01:35.759791900Z",
             "url": "app-release/8f5eead7cb46ec18d7c90ab978f4e743700653f01d77f54ce1bcb69f8fbd8df7.json",
             "sha256": "8f5eead7cb46ec18d7c90ab978f4e743700653f01d77f54ce1bcb69f8fbd8df7",
             "sourceUrl": "https://github.com/winter1l/DimaNow/releases"
